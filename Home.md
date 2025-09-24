@@ -1,4 +1,7 @@
-Welcome to the enterprise-app wiki!
 
 # Enterprise Information System (EIS)
-e.g. ERP
+- Enterprise Resource Planning(ERP)
+- Customer Relationship Management (CRM)
+- Supply Chain Management (SCM)
+- Human Resource Information System (HRIS)
+  - Human Capital Management (HCM)
